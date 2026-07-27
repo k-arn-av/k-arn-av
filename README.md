@@ -1,7 +1,7 @@
 ## Arnav Here!
 
 I am currently a sophomore at USM, pursuing CS for my bachelor's. Really enthusiastic about AI engines and models.
-Currently building and learning about a custom Neural Network model, using CPP and Python. 
+Currently building about a custom ML model from scratch, learning through the way, using C++ and Python. 
 
 <!--
 **k-arn-av/k-arn-av** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
