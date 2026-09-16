@@ -1,6 +1,6 @@
 ## Arnav Here!
 
-I am currently a sophomore at USM, pursuing CS for my bachelor's. Really enthusiastic about AI engines and models.
+I am currently a sophomore at USM, pursuing CS for my bachelor's and really enthusiastic about AI engines and models.
 Recently built a custom ML model from scratch; Currently working on Software Development and DSA problems. Goals: learning through the way, using C++ and Python. 
 
 <!--
